@@ -60,7 +60,7 @@
 
         <!-- Botón para confirmar y ejecutar la redirección -->
         <button 
-          @click="exitGame"
+          @click="exitGameAction"
           class="py-2.5 bg-red-600 border-2 border-black text-xs uppercase text-white font-bold
                  shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-red-500 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none transition-all"
         >
@@ -80,13 +80,12 @@ import PokemonPicture from '../components/PokemonPicture.vue';
 import { usePokemons } from '../composables/usePokemonsForQuiz';
 import { ref } from 'vue'
 import GameOverModal from '../components/GameOverModal.vue';
-const { pokemon, mixPokemonArray, score, lives } = usePokemons();
+const { pokemon, initGame, score, exitGame } = usePokemons();
 const router = useRouter()
-mixPokemonArray();
+initGame()
 const showQuitModal = ref(false)
-const exitGame = ()=>{
-  score.value=0;
-  lives.value = 5;
+const exitGameAction = ()=>{
+  exitGame();
   router.push('/')
 }
 

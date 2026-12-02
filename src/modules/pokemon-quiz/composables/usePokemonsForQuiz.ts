@@ -18,6 +18,15 @@ export const usePokemons=()=>{
         pokemonStore.setHiddenPokemon(pokemonArr.value[rndInt]);
     }
 
+    const initGame =async()=>{
+        if(pokemonArr.value.length>0 && pokemon) return;
+        await mixPokemonArray();
+        
+    }
+    const exitGame = async ()=>{
+        pokemonStore.exitGame();
+    }
+
     const checkAnswer = async (selectedId: number) => {
         if (!pokemon.value || showAnswer.value) return;
 
@@ -76,7 +85,9 @@ export const usePokemons=()=>{
         continueGame,
         score,
         isGameOver,
-        getTopScores
+        getTopScores,
+        initGame,
+        exitGame
     }
 
 }

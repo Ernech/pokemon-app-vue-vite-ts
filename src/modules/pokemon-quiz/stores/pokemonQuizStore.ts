@@ -74,6 +74,12 @@ export const usePokemonStore = defineStore('pokemon',{
             this.lives=5;
             this.score=0;
         },
+        exitGame(){
+            this.clearState();
+            this.lives=5;
+            this.score=0;
+            localStorage.removeItem('pokemon-quiz-state');
+        },
          gameOver(){
         if (!this.isGameOver) return;
        
