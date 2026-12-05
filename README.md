@@ -1,5 +1,42 @@
-# Vue 3 + TypeScript + Vite
+# Pokémon Quiz
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A Vue 3 silhouette guessing game where players identify hidden Pokémon from multiple-choice options, track their score and lives, and resume their session across page reloads.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## Tech Stack
+
+- **Vue 3** (Composition API & Composables)
+- **Pinia** (with `pinia-plugin-persistedstate` for local state persistence)
+- **TypeScript & Vite**
+- **Tailwind CSS**
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- npm
+
+### Installation & Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Ernech/pokemon-app-vue-vite-ts.git
+cd <your-project-folder>
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Execute project:
+
+```bash
+npm run dev
+```
+
+**Acknowledgments**
+
+This project started as a foundational exercise from Fernando Herrera's Vue.js course called  __Vue.js: De cero a experto__ available on DevTalles and Udemy. 
